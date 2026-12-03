@@ -1,7 +1,7 @@
 # Exact macOS keyboard layout mapping: English (QWERTY) <-> Ukrainian
 
 EN_CHARS = "`qwertyuiop[]asdfghjkl;'zxcvbnm,.~QWERTYUIOP{}ASDFGHJKL:\"ZXCVBNM<>?"
-UA_CHARS = "'йцукенгшщзхїфівапролджєячсмитьбю₴ЙЦУКЕНГШЩЗХЇФІВАПРОЛДЖЄЯЧСМИТЬБЮ,"
+UA_CHARS = "ґйцукенгшщзхїфівапролджєячсмитьбюҐЙЦУКЕНГШЩЗХЇФІВАПРОЛДЖЄЯЧСМИТЬБЮ,"
 
 EN_TO_UA = str.maketrans(EN_CHARS, UA_CHARS)
 UA_TO_EN = str.maketrans(UA_CHARS, EN_CHARS)
